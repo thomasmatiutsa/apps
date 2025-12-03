@@ -1,0 +1,4 @@
+west:
+  command: /home/thomas/zephyrproject/.venv/bin/west build -b nucleo_f446re -p
+  topdir: /home/thomas/zephyrproject
+  version: 1.4.0

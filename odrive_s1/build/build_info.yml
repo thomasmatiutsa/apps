@@ -1,0 +1,62 @@
+cmake:
+  application:
+    configuration-dir: '/home/thomas/zephyrproject/apps/odrive_s1'
+    source-dir: '/home/thomas/zephyrproject/apps/odrive_s1'
+  board:
+    name: 'nucleo_f446re'
+    path:
+     - '/home/thomas/zephyrproject/zephyr/boards/st/nucleo_f446re'
+    qualifiers: 'stm32f446xx'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/thomas/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/thomas/zephyrproject/zephyr/boards/st/nucleo_f446re/nucleo_f446re.dts'
+     - 'boards/nucleo_f446re.overlay'
+    include-dirs:
+     - '/home/thomas/zephyrproject/modules/hal/ambiq/dts'
+     - '/home/thomas/zephyrproject/modules/hal/atmel/include'
+     - '/home/thomas/zephyrproject/modules/hal/bouffalolab/include'
+     - '/home/thomas/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - '/home/thomas/zephyrproject/modules/hal/gigadevice/include'
+     - '/home/thomas/zephyrproject/modules/hal/microchip/include'
+     - '/home/thomas/zephyrproject/modules/hal/microchip/dts'
+     - '/home/thomas/zephyrproject/modules/hal/nuvoton/dts'
+     - '/home/thomas/zephyrproject/modules/hal/nxp/dts'
+     - '/home/thomas/zephyrproject/modules/hal/stm32/dts'
+     - '/home/thomas/zephyrproject/modules/hal/ti/dts'
+     - '/home/thomas/zephyrproject/apps/odrive_s1/include'
+     - '/home/thomas/zephyrproject/zephyr/include'
+     - '/home/thomas/zephyrproject/zephyr/include/zephyr'
+     - '/home/thomas/zephyrproject/zephyr/dts/common'
+     - '/home/thomas/zephyrproject/zephyr/dts/vendor'
+     - '/home/thomas/zephyrproject/zephyr/dts/rx'
+     - '/home/thomas/zephyrproject/zephyr/dts/x86'
+     - '/home/thomas/zephyrproject/zephyr/dts/xtensa'
+     - '/home/thomas/zephyrproject/zephyr/dts/sparc'
+     - '/home/thomas/zephyrproject/zephyr/dts/riscv'
+     - '/home/thomas/zephyrproject/zephyr/dts/posix'
+     - '/home/thomas/zephyrproject/zephyr/dts/arm64'
+     - '/home/thomas/zephyrproject/zephyr/dts/arm'
+     - '/home/thomas/zephyrproject/zephyr/dts/arc'
+     - '/home/thomas/zephyrproject/zephyr/dts'
+    user-files:
+     - 'boards/nucleo_f446re.overlay'
+  kconfig:
+    files:
+     - '/home/thomas/zephyrproject/zephyr/boards/st/nucleo_f446re/nucleo_f446re_defconfig'
+     - '/home/thomas/zephyrproject/apps/odrive_s1/prj.conf'
+    user-files:
+     - '/home/thomas/zephyrproject/apps/odrive_s1/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/thomas/zephyr-sdk-0.17.2'
+  zephyr:
+    version: '4.2.0-rc3'
+    zephyr-base: '/home/thomas/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/home/thomas/zephyrproject/.venv/bin/west build -b nucleo_f446re -p'
+  topdir: '/home/thomas/zephyrproject'
+  version: '1.4.0'
